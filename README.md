@@ -11,11 +11,6 @@ A smart product search system that combines:
 
 ### 1. Clone the repository
 
-```bash
-git clone https://github.com/tanny1357/SearchOptimizer.git
-cd SearchOptimizer
-```
-
 ### 2. Create and activate virtual environment
 
 ```bash
